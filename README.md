@@ -1,4 +1,4 @@
-# AI Resume Generator (Desktop)
+# AI Resume Generator 
 
 A simple, sellable desktop app that turns raw candidate details into an ATS-friendly resume using OpenAI and exports it to PDF.
 
@@ -46,7 +46,6 @@ pyinstaller --noconsole --onefile --add-data "sun-valley.tcl;." main.py
 ```
 The executable will be in `dist/`.
 
-> Tip: You can bundle fonts, a nicer ttk theme, and your own icon with PyInstaller flags.
 
 ## How to Use (Service Workflow)
 
@@ -58,10 +57,7 @@ The executable will be in `dist/`.
 4. Choose a style and **Export PDF**.
 5. Deliver the PDF (and optionally LinkedIn summary / cover letter) to your client.
 
-## Notes
-- The app never sends files or personal data anywhere except to OpenAI for text generation.
-- Output quality improves with specific, quantifiable achievements in the input.
-- Models tested: `gpt-4o-mini`, `gpt-4o`. You can change via Settings.
+
 
 ## License
 MIT
